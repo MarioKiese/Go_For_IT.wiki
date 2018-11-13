@@ -12,3 +12,5 @@ Because of userdata-security, all userdata are divided into personal and public 
 * steps for challenges
 * profile picture
 * "backup files"
+* list of friends
+* list of challenges
